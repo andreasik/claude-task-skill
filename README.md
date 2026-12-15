@@ -26,7 +26,7 @@ Feedback after testing? Just tell Claude; it fixes on the same branch and update
 
 **As a plugin:**
 ```
-/plugin marketplace add <your-github-user>/claude-task-skill
+/plugin marketplace add andreasik/claude-task-skill
 /plugin install task@claude-task-skill
 ```
 
