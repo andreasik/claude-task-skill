@@ -1,0 +1,11 @@
+{
+  "name": "claude-task-skill",
+  "owner": { "name": "Andrey Khokhlov" },
+  "plugins": [
+    {
+      "name": "task",
+      "source": "./",
+      "description": "/task <issue>: work one GitHub issue end to end — plan, wait for OK, branch, implement, self-check, report, PR (never merges)."
+    }
+  ]
+}
