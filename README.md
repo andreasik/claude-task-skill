@@ -3,15 +3,18 @@
 `/task 42` makes Claude Code work one GitHub issue end to end, with you in control:
 
 1. **Read** the issue and only the code it touches.
-2. **Plan** in chat (files, approach, risks, "Done when" checks marked *by code* / *by hand*, out of scope) —
-   then **stop and wait for your OK**. `/task 42 --dry-run` stops here and creates nothing.
+2. **Plan** in chat (files, approach, risks, a short *feel spec* for feel tasks, at most 5 "Done when" scenarios
+   marked *by code* / *by hand*, out of scope) — then **stop and wait for your OK**. On OK the issue body is rewritten
+   with the agreed spec. `/task 42 --dry-run` stops here and creates nothing.
 3. **Branch** from the base branch and implement **one** feature. Your uncommitted files are never touched or committed.
-4. **Self-check:** build / tests with hard time limits; every check honestly marked *checked by code* or *needs your check*.
+4. **Self-check:** build / tests with hard time limits; tests replay the Done-when scenarios (repeated, unhappy
+   paths too); every check honestly marked *checked by code* or *needs your check*.
 5. **Reviewer** (risky tasks only): one independent subagent with a fresh context reviews the diff against the issue.
 6. **Report:** what changed, the numbers, exactly what you should check by hand.
 7. **PR** with `Closes #42` and a checklist. **It never merges** — you merge after checking.
 
-Feedback after testing? Just tell Claude; it fixes on the same branch and updates the PR.
+Feedback after testing? Just tell Claude: each round's decisions go into the issue, a bug you found gets a failing
+test first, new asks become new issues, and after 2 feel rounds it proposes merging what works.
 
 ## Requirements
 - [Claude Code](https://claude.com/claude-code)

@@ -1,7 +1,7 @@
 {
   "name": "task",
   "description": "/task <issue>: work one GitHub issue end to end — plan, wait for OK, branch, implement, self-check, report, PR (never merges).",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": { "name": "Andrey Khokhlov" },
   "license": "MIT"
 }
